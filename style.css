@@ -72,10 +72,10 @@ h2, a, strong{
     position:fixed;
     display:none;
     top:20px;
-    left:150px;
-    width:60%;
+    left:90px;
+    width:80%;
     max-width:500px;
-    height:50%;
+    height:auto;
     border:1px solid rgba(0, 255, 200, 0.6);
     padding:10px;
     border-radius:10px;
@@ -104,6 +104,7 @@ a{
 }
 .oyunresim{
     width:200px;
+    margin-top:10px;
     height:100px;
     object-fit:cover;
     border-radius:9px;
@@ -117,6 +118,7 @@ hr{
 .icap{
     display:flex;
     justify-content:center;
+    flex-wrap:wrap;
     align-items:center;
     gap:8px;
 }
